@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+
+# Secrets 
+.env
+
+# Downloaded papers and everything built from them.
+# The manifest in corpus/ is enough to rebuild all of it.
+data/
+
+# Editors and OS
+.vscode/
+.DS_Store
+Thumbs.db

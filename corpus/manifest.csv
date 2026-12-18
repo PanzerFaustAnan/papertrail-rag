@@ -1,0 +1,51 @@
+arxiv_id,short_name,group,year,first_author,title,license
+1505.04597v1,U-Net,segmentation,2015,Ronneberger,U-Net: Convolutional Networks for Biomedical Image Segmentation,arxiv-nonexclusive
+1606.06650v1,3D U-Net,segmentation,2016,Çiçek,3D U-Net: Learning Dense Volumetric Segmentation from Sparse Annotation,arxiv-nonexclusive
+1606.04797v1,V-Net,segmentation,2016,Milletari,V-Net: Fully Convolutional Neural Networks for Volumetric Medical Image Segmentation,arxiv-nonexclusive
+1804.03999v3,Attention U-Net,segmentation,2018,Oktay,Attention U-Net: Learning Where to Look for the Pancreas,cc-by-4.0
+1810.11654v3,SegResNet,segmentation,2018,Myronenko,3D MRI brain tumor segmentation using autoencoder regularization,arxiv-nonexclusive
+1603.05959v3,DeepMedic,segmentation,2016,Kamnitsas,Efficient Multi-Scale 3D CNN with Fully Connected CRF for Accurate Brain Lesion Segmentation,arxiv-nonexclusive
+1904.08128v2,nnU-Net,segmentation,2019,Isensee,Automated Design of Deep Learning Methods for Biomedical Image Segmentation,arxiv-nonexclusive
+2404.09556v2,nnU-Net Revisited,segmentation,2024,Isensee,nnU-Net Revisited: A Call for Rigorous Validation in 3D Medical Image Segmentation,cc-by-4.0
+2208.05868v2,TotalSegmentator,segmentation,2022,Wasserthal,TotalSegmentator: robust segmentation of 104 anatomical structures in CT images,arxiv-nonexclusive
+2405.19492v2,TotalSegmentator MRI,segmentation,2024,Akinci D'Antonoli,TotalSegmentator MRI: Robust Sequence-independent Segmentation of Multiple Anatomic Structures in MRI,arxiv-nonexclusive
+2304.02643v1,Segment Anything,segmentation,2023,Kirillov,Segment Anything,arxiv-nonexclusive
+2304.12306v3,MedSAM,segmentation,2023,Ma,Segment Anything in Medical Images,cc-by-nc-nd-4.0
+2304.06131v1,UniverSeg,segmentation,2023,Butoi,UniverSeg: Universal Medical Image Segmentation,cc-by-4.0
+2211.02701v1,MONAI,segmentation,2022,Cardoso,MONAI: An open-source framework for deep learning in healthcare,cc-by-4.0
+1801.04161v2,QuickNAT,brain-mri,2018,Roy,QuickNAT: A Fully Convolutional Network for Quick and Accurate Segmentation of Neuroanatomy,arxiv-nonexclusive
+2107.09559v4,SynthSeg,brain-mri,2021,Billot,SynthSeg: Segmentation of brain MRI scans of any contrast and resolution without retraining,arxiv-nonexclusive
+2203.01969v3,SynthSeg+,brain-mri,2022,Billot,Robust Segmentation of Brain MRI in the Wild with Hierarchical CNNs and no Retraining,arxiv-nonexclusive
+2203.09974v2,SynthStrip,brain-mri,2022,Hoopes,SynthStrip: Skull-Stripping for Any Brain Image,cc-by-4.0
+2012.13340v1,SynthSR,brain-mri,2020,Iglesias,"Joint super-resolution and synthesis of 1 mm isotropic MP-RAGE volumes from clinical MRI exams with scans of different orientation, resolution and contrast",cc-by-nc-nd-4.0
+1910.03866v4,FastSurfer,brain-mri,2019,Henschel,FastSurfer -- A fast and accurate deep learning based neuroimaging pipeline,arxiv-nonexclusive
+2112.09654v2,FastSurferVINN,brain-mri,2021,Henschel,FastSurferVINN: Building Resolution-Independence into Deep Learning Segmentation Methods -- A Solution for HighRes Brain MRI,arxiv-nonexclusive
+1901.11341v2,HD-BET,brain-mri,2019,Isensee,Automated brain extraction of multi-sequence MRI using artificial neural networks,arxiv-nonexclusive
+1802.02604v3,VoxelMorph (CVPR),registration,2018,Balakrishnan,An Unsupervised Learning Model for Deformable Medical Image Registration,arxiv-nonexclusive
+1809.05231v3,VoxelMorph (TMI),registration,2018,Balakrishnan,VoxelMorph: A Learning Framework for Deformable Medical Image Registration,arxiv-nonexclusive
+2004.10282v4,SynthMorph,registration,2020,Hoffmann,SynthMorph: learning contrast-invariant registration without acquired images,cc-by-4.0
+2101.01035v2,HyperMorph,registration,2021,Hoopes,HyperMorph: Amortized Hyperparameter Learning for Image Registration,arxiv-nonexclusive
+2111.10480v6,TransMorph,registration,2021,Chen,TransMorph: Transformer for unsupervised medical image registration,arxiv-nonexclusive
+2112.05149v2,DiffuseMorph,registration,2021,Kim,DiffuseMorph: Unsupervised Deformable Image Registration Using Diffusion Model,cc-by-nc-nd-4.0
+2010.11929v2,Vision Transformer,transformers,2020,Dosovitskiy,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,arxiv-nonexclusive
+2103.14030v2,Swin Transformer,transformers,2021,Liu,Swin Transformer: Hierarchical Vision Transformer using Shifted Windows,cc-by-4.0
+2103.10504v3,UNETR,transformers,2021,Hatamizadeh,UNETR: Transformers for 3D Medical Image Segmentation,cc-by-nc-nd-4.0
+2201.01266v1,Swin UNETR,transformers,2022,Hatamizadeh,Swin UNETR: Swin Transformers for Semantic Segmentation of Brain Tumors in MRI Images,cc-by-nc-nd-4.0
+2102.04306v1,TransUNet,transformers,2021,Chen,TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation,cc-by-4.0
+2103.00020v1,CLIP,vision-language,2021,Radford,Learning Transferable Visual Models From Natural Language Supervision,arxiv-nonexclusive
+2303.15343v4,SigLIP,vision-language,2023,Zhai,Sigmoid Loss for Language Image Pre-Training,cc-by-4.0
+2507.05201v4,MedGemma and MedSigLIP,vision-language,2025,Sellergren,MedGemma Technical Report,cc-by-4.0
+2303.00915v3,BiomedCLIP,vision-language,2023,Zhang,BiomedCLIP: a multimodal biomedical foundation model pretrained from fifteen million scientific image-text pairs,arxiv-nonexclusive
+2010.00747v2,ConVIRT,vision-language,2020,Zhang,Contrastive Learning of Medical Visual Representations from Paired Images and Text,arxiv-nonexclusive
+2210.10163v1,MedCLIP,vision-language,2022,Wang,MedCLIP: Contrastive Learning from Unpaired Medical Images and Text,cc-by-4.0
+2006.11239v2,DDPM,diffusion,2020,Ho,Denoising Diffusion Probabilistic Models,arxiv-nonexclusive
+2010.02502v4,DDIM,diffusion,2020,Song,Denoising Diffusion Implicit Models,arxiv-nonexclusive
+2102.09672v1,Improved DDPM,diffusion,2021,Nichol,Improved Denoising Diffusion Probabilistic Models,arxiv-nonexclusive
+2011.13456v2,Score SDE,diffusion,2020,Song,Score-Based Generative Modeling through Stochastic Differential Equations,arxiv-nonexclusive
+2105.05233v4,Guided Diffusion,diffusion,2021,Dhariwal,Diffusion Models Beat GANs on Image Synthesis,arxiv-nonexclusive
+2112.10752v2,Latent Diffusion,diffusion,2021,Rombach,High-Resolution Image Synthesis with Latent Diffusion Models,arxiv-nonexclusive
+2207.12598v1,Classifier-Free Guidance,diffusion,2022,Ho,Classifier-Free Diffusion Guidance,arxiv-nonexclusive
+2212.09748v2,Diffusion Transformer,diffusion,2022,Peebles,Scalable Diffusion Models with Transformers,cc-by-4.0
+2209.07162v1,Brain Latent Diffusion,diffusion,2022,Pinaya,Brain Imaging Generation with Latent Diffusion Models,cc-by-4.0
+2211.00611v5,MedSegDiff,diffusion,2022,Wu,MedSegDiff: Medical Image Segmentation with Diffusion Probabilistic Model,cc-by-4.0
+2203.04306v2,Diffusion Anomaly Detection,diffusion,2022,Wolleb,Diffusion Models for Medical Anomaly Detection,arxiv-nonexclusive

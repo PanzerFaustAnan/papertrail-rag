@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "papertrail"
+version = "0.1.0"
+description = "Question answering over medical imaging papers, where every claim carries a quote that code checks."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests==2.34.2",
+]
+
+[project.optional-dependencies]
+# Tools for developing and testing. A server running the app never needs them.
+dev = [
+    "pytest==9.2.0",
+]
+
+[tool.setuptools]
+packages = ["papertrail"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
