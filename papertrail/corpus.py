@@ -43,7 +43,7 @@ ARXIV_ID = re.compile(r"^\d{4}\.\d{4,5}v\d+$")
 # arXiv asks automated tools to wait about 3 seconds between requests and to
 # say who they are.
 DELAY_SECONDS = 3
-HEADERS = {"User-Agent": "papertrail/0.1 (learning project; github.com/PanzerFaustAnan/papertrail)"}
+HEADERS = {"User-Agent": "papertrail/0.2 (learning project; github.com/PanzerFaustAnan/papertrail-rag)"}
 
 
 @dataclass(frozen=True)

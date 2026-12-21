@@ -19,3 +19,19 @@ pip install -e ".[dev]"
 python -m papertrail.corpus     # downloads 50 PDFs into data/pdfs/ (about 3 minutes)
 pytest
 ```
+
+## Reading the PDFs
+
+```bash
+python -m papertrail.parse            # both methods, all 50 papers (about 8 minutes)
+python -m papertrail.parse --compare  # what the simple method gets wrong
+```
+
+Each paper becomes a list of text blocks in reading order, saved to `data/parsed/<method>/<arxiv_id>.jsonl`. Every block has a label: paragraph, heading, caption, equation, table, footnote or reference.
+
+Two methods, so I can measure the difference later:
+
+- **naive**: pypdf's text, one block per page, no clean-up.
+- **layout**: PyMuPDF's layout model finds and labels the boxes on each page in reading order. My code then drops page headers, footers and figure contents, restores the spaces between words, rejoins hyphenated words, turns tables into rows, and marks the reference list.
+
+What the simple method leaves in, across all 50 papers: 532 pages starting with a running header or page number, 7,073 words split by a line-end hyphen, 6,726 ligature characters (ﬁ, ﬂ) that break word matching, and the reference lists, which are 19% of all the text.
