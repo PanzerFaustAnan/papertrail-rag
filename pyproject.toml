@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "papertrail"
-version = "0.2.0"
+version = "0.3.0"
 description = "Question answering over medical imaging papers, where every claim carries a quote that code checks."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -12,6 +12,7 @@ dependencies = [
     "requests==2.34.2",
     "pymupdf4llm==2.2",   # layout model: finds and labels the boxes on each page
     "pypdf==7.4.1",        # the simple baseline reader
+    "tokenizers==0.23.3",  # the embedding model's tokenizer, to measure chunks in tokens
 ]
 
 [project.optional-dependencies]

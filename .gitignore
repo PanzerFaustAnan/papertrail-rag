@@ -8,7 +8,6 @@ __pycache__/
 .env
 
 # Downloaded papers and everything built from them.
-# The manifest in corpus/ is enough to rebuild all of it.
 data/
 
 # Editors and OS
