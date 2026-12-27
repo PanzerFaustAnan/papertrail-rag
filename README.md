@@ -71,3 +71,14 @@ python -m papertrail.questions --show dev  # read the questions
 Each answerable question comes with the paper, the page and a short quote that supports the answer. Code checks that every quote is really in the paper, whichever parser read it, and that the unanswerable ones don't have their key words in the paper. 30 questions are for tuning (dev); the other 70 (test) are run once, at the end.
 
 The questions were drafted with an AI assistant, in different words from the papers. They are a small set for comparing my own versions, not a benchmark.
+
+## Searching by meaning
+
+```bash
+python -m papertrail.embed     # every chunk becomes a vector 
+python -m papertrail.search "How deep is DeepMedic?"
+```
+
+The embedding model turns each chunk into 384 numbers (a 384 dimentional latent space) that capture its semantic meaning. A question gets the same treatment, and the chunks whose vectors point in the closest direction (highest cosine similarity) are returned. For now this is exact search: the question is compared with every chunk, in NumPy.
+
+
