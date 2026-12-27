@@ -2,7 +2,7 @@
 
 Initial plan is to build a system where you can ask a question about medical imaging papers and get an answer where every claim comes with a quote from the paper, checked by code. If no quote backs the answer, it says so instead of guessing.
 
-I'm building it step by step to learn retrieval-augmented generation (RAG) from the ground up: parsing PDFs, chunking, embeddings, vector search with Qdrant, hybrid search, reranking, grounded generation, and measuring all of it on a question set I wrote myself.
+I'm building it step by step to learn retrieval-augmented generation (RAG) from the ground up: parsing PDFs, chunking, embeddings, vector search with Qdrant, hybrid search, reranking, grounded generation, and measuring all of it on a set of 100 questions with known answers.
 
 **Status:** in progress.
 
@@ -51,3 +51,23 @@ Two strategies, both aiming at 300 tokens per chunk:
 - **structured**: never crosses a section heading; packs paragraphs up to 300 tokens and splits long ones between sentences; tables (split by rows, keeping the column names), figure captions and footnotes are chunks of their own; each chunk carries a header like `SynthSeg | 3.1.2. Initial HR synthetic image` that is embedded with it. Reference lists are left out.
 
 Three sets are built, saved to `data/chunks/`: `naive-fixed` (the simplest pipeline), `layout-fixed` and `layout-structured`, so I can tell how much careful parsing and careful chunking each add.
+
+## The question set
+
+```bash
+python -m papertrail.questions             # check the set against the papers
+python -m papertrail.questions --show dev  # read the questions
+```
+
+`eval/questions.jsonl` has 100 questions with known answers, made before any search code existed:
+
+| Type | Count | Example |
+| --- | --- | --- |
+| text | 55 | How many optimisation steps was SynthSeg trained for? |
+| table | 15 | How many million weights does the largest TransMorph have? |
+| cross | 15 | How do VoxelMorph and SynthSeg differ in what they learn from? |
+| unanswerable | 15 | How fast does MedSAM run on a smartphone? |
+
+Each answerable question comes with the paper, the page and a short quote that supports the answer. Code checks that every quote is really in the paper, whichever parser read it, and that the unanswerable ones don't have their key words in the paper. 30 questions are for tuning (dev); the other 70 (test) are run once, at the end.
+
+The questions were drafted with an AI assistant, in different words from the papers. They are a small set for comparing my own versions, not a benchmark.

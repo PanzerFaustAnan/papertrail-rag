@@ -4,11 +4,6 @@ Search never returns a whole paper. It returns a few chunks, and the LLM
 only sees those. So a chunk has to be small enough to be about one thing,
 and big enough to make sense on its own.
 
-Chunk sizes are counted in the embedding model's own tokens (commit 5 uses
-BAAI/bge-small-en-v1.5). That model reads at most 512 tokens; anything after
-that is cut off without a warning. Counting words or characters instead
-would let some chunks silently lose their ending.
-
 Two strategies, so commit 6 can measure the difference:
 
 - fixed:      all of a paper's text in one long string, cut every `size`
