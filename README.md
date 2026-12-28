@@ -79,6 +79,6 @@ python -m papertrail.embed     # every chunk becomes a vector
 python -m papertrail.search "How deep is DeepMedic?"
 ```
 
-The embedding model turns each chunk into 384 numbers (a 384 dimentional latent space) that capture its semantic meaning. A question gets the same treatment, and the chunks whose vectors point in the closest direction (highest cosine similarity) are returned. For now this is exact search: the question is compared with every chunk, in NumPy.
+The embedding model turns each chunk into 384 numbers (a 384-dimensional latent space) that capture its semantic meaning. A question gets the same treatment, and the chunks whose vectors point in the closest direction (highest cosine similarity) are returned. For now this is exact search: the question is compared with every chunk, in NumPy.
 
-
+To embed on Kaggle's free GPU instead, use `notebooks/01_embed_chunks.ipynb`.
