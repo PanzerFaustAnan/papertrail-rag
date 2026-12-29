@@ -68,7 +68,7 @@ python -m papertrail.questions --show dev  # read the questions
 | cross | 15 | How do VoxelMorph and SynthSeg differ in what they learn from? |
 | unanswerable | 15 | How fast does MedSAM run on a smartphone? |
 
-Each answerable question comes with the paper, the page and a short quote that supports the answer. Code checks that every quote is really in the paper, whichever parser read it, and that the unanswerable ones don't have their key words in the paper. 30 questions are for tuning (dev); the other 70 (test) are run once, at the end.
+Each answerable question comes with the paper, the page and one or more short quotes that support the answer. Code checks that every quote is really in the paper, whichever parser read it, and that the unanswerable ones don't have their key words in the paper. 30 questions are for tuning (dev); the other 70 (test) are run once, at the end.
 
 The questions were drafted with an AI assistant, in different words from the papers. They are a small set for comparing my own versions, not a benchmark.
 
@@ -82,3 +82,18 @@ python -m papertrail.search "How deep is DeepMedic?"
 The embedding model turns each chunk into 384 numbers (a 384-dimensional latent space) that capture its semantic meaning. A question gets the same treatment, and the chunks whose vectors point in the closest direction (highest cosine similarity) are returned. For now this is exact search: the question is compared with every chunk, in NumPy.
 
 To embed on Kaggle's free GPU instead, use `notebooks/01_embed_chunks.ipynb`.
+
+## Measuring the search
+
+```bash
+python -m papertrail.evaluate                             # score all three chunk sets
+python -m papertrail.evaluate --misses layout-structured  # what it got wrong
+```
+
+Each dev question with an answer (25 of the 30) is asked on all three chunk sets. A chunk is right when it comes from the right paper and contains one of the gold quotes. A cross-paper question only counts when passages from both papers are found.
+
+- **hit@k**: share of questions answered within the first k chunks.
+- **MRR**: average of 1/rank of the right chunk.
+- **hit in 1,500 tokens**: the same amount of text for every set. Structured chunks are smaller, so their top 5 is less to read than the top 5 of the others.
+
+Each comparison comes with a 95% bootstrap range, because 25 questions are few and a small difference can be luck.
